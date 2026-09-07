@@ -6,7 +6,7 @@
 🚀 ABOUT ME
 <sub> 🎓 Pursuing an Integrated BCA + MCA degree <br> 💻 Currently learning C and Python <br> 🧮 Interested in Mathematics and Logical Problem Solving <br> 🌱 Learning something new every day <br> 🎯 Working towards becoming a strong programmer </sub>
 💻 LANGUAGES & TOOLS
-<p align="center"> <img src="" /> </p> <p align="center"> <sub>Currently learning • Practicing • Exploring</sub> </p>
+<p align="center"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6Oksiy-BmvlYJiBhSS6ix0mzKjO23y94e1GgPdz9CBrLAs6Xd0ypTK2o&s=10" /> </p> <p align="center"> <sub>Currently learning • Practicing • Exploring</sub> </p>
 🧠 CURRENTLY LEARNING
 <sub>
 
