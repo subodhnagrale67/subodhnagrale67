@@ -7,7 +7,7 @@
 
 <br>
 
-<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUo4JirUQNpkRWlUuapdf0DaepHYiNWNYjbrz4Cf_fFA&s=10" alt="Profile Visitors" />
+<img src="" alt="Profile Visitors" />
 
 </div>
 
