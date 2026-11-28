@@ -7,7 +7,7 @@
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=subodhnagrale67&label=PROFILE%20VISITORS&color=0e75b6&style=flat-square" alt="Profile Visitors" />
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUo4JirUQNpkRWlUuapdf0DaepHYiNWNYjbrz4Cf_fFA&s=10" alt="Profile Visitors" />
 
 </div>
 
